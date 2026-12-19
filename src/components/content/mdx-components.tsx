@@ -9,6 +9,7 @@ import { ArticleImageFromGallery } from "./article-image-from-gallery";
 import CharisName from "../CharisName";
 import { DraftArticleImage } from "./draft-article-image";
 import { DraftGallery } from "./draft-gallery";
+import { FacebookVideo } from "./facebook-video";
 
 /**
  * Custom element/component map passed to `<MDXRemote components={...} />`.
@@ -36,6 +37,7 @@ export const mdxComponents: MDXComponents = {
   DraftGallery,
   GalleryFromEvent,
   CharisName,
+  FacebookVideo,
 };
 
 {
